@@ -66,7 +66,7 @@ export default function Graph3D({ data }) {
     const sprite = new SpriteText(node.label || node.id);
     sprite.textHeight = 4;
     sprite.fontWeight = "600";
-    sprite.fontFace = "Inter";
+    sprite.fontFace = "Poppins";
     sprite.color = '#6ec8e8'; // Default: muted cyan text
     sprite.position.y = 5;
     sprite.material.depthTest = false;
@@ -108,7 +108,7 @@ export default function Graph3D({ data }) {
     // Create the text label
     const sprite = new SpriteText(link.type || 'LINK');
     sprite.textHeight = 1.6;
-    sprite.fontFace = "Inter";
+    sprite.fontFace = "Poppins";
     sprite.fontWeight = "600";
 
     let textColor = '#2a4a66'; // Muted blue-teal for idle edges

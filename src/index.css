@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
 :root {
   --background: #04060e;
   --text-primary: #c8e6ff;
@@ -10,7 +12,7 @@ body {
   padding: 0;
   background: radial-gradient(ellipse at 50% 40%, #0a1628 0%, #060d1a 40%, #020408 100%);
   color: var(--text-primary);
-  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
   overflow: hidden;
   height: 100vh;
   width: 100vw;
